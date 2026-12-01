@@ -1,4 +1,4 @@
-# RedCat. Use when ARTEX failing.
+# RedCat. Use when ARTEX is failing.
 
 **A hypothesis-driven red-team plugin for AI agents. For authorized security testing only.**
 
@@ -14,19 +14,19 @@ The library lives **outside** the skill folder on purpose: agents read one skill
 
 ## Why RedCat
 
-- Unlike ARTEX, **RedCat is not autonomous**. RedCat is a surgericall knife, and **you are still the surgerist**.
+- Unlike ARTEX, **RedCat is not autonomous**. RedCat is a surgical knife, and **you are still the surgeon**.
 - **Most complete and deep recon skill** among all other pentest/redteam harnesses. My own knowledge of 20+ years of hacking.
-- **Most complete skill library**, sorted and ranked. no trash.
-- **Own skill router** to handle a large skill library. Most of skills are rewriten in STE, saving context.
+- **Most complete skill library**, sorted and ranked. No trash.
+- **Own skill router** to handle a large skill library. Most of the skills are rewritten in STE, saving context.
 - **Over 20k$ in bounty** programs earned.
 - Over 100+ targets pwned (including Fortune 500), **where artex failed**.
 - **Hardened scope disciplene**. Really.
-- True model-agnostic. Skills that **expands model own knowledge, but never limits it**.
+- Truly model-agnostic. Skills that **expands model own knowledge, but never limits it**.
 - **Installs missing tools on the fly**, cuz 100+ of them will be used.
-- Works almost like a human, **googling what model doesn't know** (new vulns, unknown behaviors).
+- Works almost like a human, **googling what the model doesn't know** (new vulns, unknown behaviors).
 - **Component deep-dive skill**. RedCat will identify, find, download, decrypt, and pwn IoT firmware (if find any exposed) by its own to break into a target.
 - **curl-impersonate/curl_cffi with real Chrome fingerprint everywhere**. No curl. It's 2026 after all.
-- Initially RedCat was made for war. But made with love. **Use it responsively. FBI is not a joke.**
+- Initially RedCat was made for war. But made with love. **Use it responsibly. FBI is not a joke.**
 
 ---
 
@@ -185,7 +185,7 @@ This plugin is for **explicitly authorized** security testing only: your own sys
 
 ### Redistribution
 
-The bundled library retains upstream provenance and license evidence in `NOTICE.md`, `library/LICENSES.tsv`, and `library/upstream-licenses/`. Upstream content remains under its own license. The author of Black-cat granted permission for RedCat to use and distribute the adapted methodology content. Content without an explicit permissive license is included only with the maintainer's intended usage rights; review obligations before redistribution.
+The bundled library retains upstream provenance and license evidence in `NOTICE.md`, `library/LICENSES.tsv`, and `library/upstream-licenses/`. Upstream content remains under its own license. Content without an explicit permissive license is included only with the maintainer's intended usage rights; review obligations before redistribution.
 
 ## Credits
 
