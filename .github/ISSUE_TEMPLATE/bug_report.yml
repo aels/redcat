@@ -1,0 +1,72 @@
+name: Bug report
+description: Report incorrect behavior in RedCat scripts, routing, or documentation
+title: "bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include secrets, private target data, or unauthorized testing evidence.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What failed?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction
+      description: Exact commands and input.
+      placeholder: |
+        python3 skills/redcat/scripts/verify_index.py .
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include relevant output or traceback.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: RedCat version or commit
+      placeholder: 1.3.2
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "3.9"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Linux
+        - macOS
+        - Windows
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I removed secrets and sensitive target data.
+          required: true
+        - label: I ran the relevant test script and included its output.
+          required: false

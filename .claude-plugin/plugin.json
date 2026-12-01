@@ -1,0 +1,14 @@
+{
+  "name": "redcat",
+  "version": "1.3.2",
+  "description": "Authorized red-team hypothesis-driven execution framework. Black-cat core (hypothesis state machine + case ledger + evidence chain) + reverse-skill engineering (deterministic router, entry gate, tool-index discipline, CI coherence checks) + a curated 1687-skill library covering the full kill chain.",
+  "author": {
+    "name": "Aels"
+  },
+  "keywords": [
+    "redteam",
+    "pentest",
+    "security",
+    "hack the planet"
+  ]
+}

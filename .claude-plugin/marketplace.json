@@ -1,0 +1,13 @@
+{
+  "name": "redcat",
+  "owner": {
+    "name": "redcat"
+  },
+  "plugins": [
+    {
+      "name": "redcat",
+      "source": "./",
+      "description": "Authorized red-team hypothesis-driven framework: Black-cat core (state machine + case ledger + evidence chain) + deterministic routing and gates + 1687-skill library covering the full kill chain."
+    }
+  ]
+}
