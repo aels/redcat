@@ -1,6 +1,6 @@
 # RedCat. Use when ARTEX is failing.
 
-**A hypothesis-driven red-team plugin for AI agents. For authorized security testing only.**
+**A hypothesis-driven red-team plugin (pentest harness) for AI agents. For authorized security testing only.**
 
 Most pentest skills are pipelines: recon-> scan -> exploit -> report. If a step fails, they just move on. This plugin works like a human tester instead: every observation becomes a **hypothesis**, every hypothesis is **proved or disproved with evidence**, and a failure sends you *back*, not forward. A machine-checked ledger keeps the whole engagement honest.
 
