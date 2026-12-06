@@ -1,5 +1,7 @@
 # RedCat. Use when ARTEX is failing.
 
+<img src="https://img.shields.io/badge/exploit.in-community-orange"> <img src="https://img.shields.io/badge/Language-python-blue"> <img src="https://img.shields.io/badge/code_quality-%E2%AD%90%E2%AD%90%E2%AD%90%E2%AD%90%E2%AD%90-green"> <img src="https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F-made_with_love-pink"> <img src="https://hits.sh/github.com/aels/redcat.svg" alt="visits">
+
 **A hypothesis-driven red-team plugin (pentest harness) for AI agents. For authorized security testing only.**
 
 Most pentest skills are pipelines: recon-> scan -> exploit -> report. If a step fails, they just move on. This plugin works like a human tester instead: every observation becomes a **hypothesis**, every hypothesis is **proved or disproved with evidence**, and a failure sends you *back*, not forward. A machine-checked ledger keeps the whole engagement honest.
