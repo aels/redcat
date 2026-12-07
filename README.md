@@ -137,6 +137,13 @@ If your agent does not scan `~/.agents/skills/`, just tell it once: *"Read and f
 cd <where you cloned> && git pull
 ```
 
+If `route.py` prints `WARNING: ranker v2 unavailable (index_sha256 mismatch)`, the committed
+`library/INDEX.rank.json` no longer matches `library/INDEX.tsv`. Rebuild it once:
+
+```
+python3 skills/redcat/scripts/build_rank.py
+```
+
 Claude Code users: `/plugin marketplace update redcat`.
 
 ---
