@@ -9,6 +9,7 @@
 - scope_targets: {domains and/or IP ranges and/or asset list, including exclusions}
 - scope_exclusions: {explicitly forbidden targets/actions}
 - depth: recon_only | poc_only | full_chain | lateral | persistence
+- time_window: {start and end of the authorized window, with timezone}
 - egress_policy: {egress restrictions}
 - cleanup_policy: {cleanup requirements}
 - blue_team_notified: yes | no
