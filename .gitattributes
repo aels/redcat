@@ -1,0 +1,5 @@
+# build_rank.py hashes library/INDEX.tsv byte-for-byte, so a Windows checkout
+# must not rewrite its line endings. Without this, core.autocrlf=true turns the
+# file into CRLF, index_sha256 never matches, and route.py silently degrades to
+# the v1 substring scorer on every Windows clone.
+library/INDEX.tsv -text

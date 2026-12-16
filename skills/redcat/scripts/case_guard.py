@@ -8,12 +8,17 @@ Exit 2  — scope missing/incomplete. Only reading docs/routing is allowed then.
 This complements case_ledger.py `verify --report` (exit gate before REPORT):
 case_guard gates the START, verify --report gates the END.
 """
-import os, re, sys
+import argparse, os, re, sys
 
 REQUIRED = ['status', 'scope_targets', 'depth', 'time_window']
 
 def main():
-    case = sys.argv[1] if len(sys.argv) > 1 else 'case'
+    ap = argparse.ArgumentParser(
+        description='Entry gate: refuse ACT before scope is locked.')
+    ap.add_argument('case', nargs='?', default='case',
+                    help='case directory (default: case)')
+    args = ap.parse_args()
+    case = args.case
     scope = os.path.join(case, 'scope.md')
     if not os.path.isfile(scope):
         print(f'BLOCKED: {scope} missing. Create it (see templates/scope.md). '
