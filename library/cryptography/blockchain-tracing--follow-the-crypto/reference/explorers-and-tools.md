@@ -63,6 +63,7 @@ wallet, and check verified source before you assert what a contract does.
 | Solana | Solana Explorer, Solscan, Solana Beach. Remember token balances live in derived token accounts, not the wallet address. |
 | Tron | Tronscan. High stablecoin transfer volume makes it a common laundering leg. |
 | XRP Ledger | XRPSCAN, Bithomp. Capture destination tags. |
+| Nano (XNO) | Nanexplorer. Block-lattice: every account has its own chain, and a transfer is a send block on the sender's chain plus a receive block on the recipient's, so read both sides; sent but not yet received funds show as receivable. |
 | Cosmos ecosystem | Mintscan and per-chain explorers; IBC transfers cross chains and need following on both sides. |
 | Substrate / Polkadot ecosystem | Subscan. |
 | Litecoin, Dogecoin, Bitcoin Cash | Blockchair covers all of them in one interface. |
